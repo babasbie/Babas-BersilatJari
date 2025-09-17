@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bersilat Jari</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #f7f5f0;
+      color: #333;
+      line-height: 1.8;
+      padding: 20px;
+    }
+    .sajak {
+      margin-bottom: 40px;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #FFF5E1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Bersilat Jari</h1>
+
+  <div class="Bersilat Jari">
+    <h2>milikNya</h2>
+    <p>
+       mengeluh dengan takdirnya sangat   
+       amat hina—dengan mengeluh pun kita 
+       masih dengan sedap melahap udara  
+       milikNya
+      
+    </p>
+  </div>
+
+  <div class="Bersilat Jari">
+    <h2>Gelora Cinta</h2>
+    <p>
+      Gelora cinta nyata adanya, 
+      seorang anak Adam yang naif  
+      akan cinta pun akhirnya menemui  
+      penghancur rasa naifnya.
+    </p>
+  </div>
+
+</body>
+</html>
